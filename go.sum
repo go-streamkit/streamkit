@@ -2,8 +2,8 @@ aqwari.net/xml v0.0.0-20210331023308-d9421b293817 h1:+3Rh5EaTzNLnzWx3/uy/mAaH/dG
 aqwari.net/xml v0.0.0-20210331023308-d9421b293817/go.mod h1:c7kkWzc7HS/t8Q2DcVY8P2d1dyWNEhEVT5pL0ZHO11c=
 github.com/Eyevinn/dash-mpd v0.19.0 h1:F9jvM375LKMZKPqa8VM9oD1Rsf8kvR3G6UGvL9ypJx0=
 github.com/Eyevinn/dash-mpd v0.19.0/go.mod h1:JcVboFRgbxl5gK/ppYzS5z35VsRi8wbwiZIOpDy6zmA=
-github.com/Eyevinn/hls-m3u8 v0.6.5 h1:qcX5h+kh3RDUQsvWzS0G8NdLquHi6eY3Ap67ywzIjgY=
-github.com/Eyevinn/hls-m3u8 v0.6.5/go.mod h1:9jzVfwCo1+TC6yz+TKDBt9gIshzI9fhVE7M5AhcOSnQ=
+github.com/Eyevinn/hls-m3u8 v0.7.0 h1:eh+d5Y0IPlHpipLuZhdAXEgvi0VvLcFdQwuYQElChgw=
+github.com/Eyevinn/hls-m3u8 v0.7.0/go.mod h1:s/uXAa1Ph0ljyA0EQAfete7FONdPi0RIj38hyMKAonU=
 github.com/andybalholm/brotli v1.0.6 h1:Yf9fFpf49Zrxb9NlQaluyE92/+X7UVHlhMNJN2sxfOI=
 github.com/andybalholm/brotli v1.0.6/go.mod h1:fO7iG3H7G2nSZ7m0zPUDn85XEX2GTukHGRSepvi9Eig=
 github.com/barkimedes/go-deepcopy v0.0.0-20220514131651-17c30cfc62df h1:GSoSVRLoBaFpOOds6QyY1L8AX7uoY+Ln3BHc22W40X0=
