@@ -3,7 +3,7 @@ module github.com/go-streamkit/streamkit
 go 1.27.1
 
 require (
-	github.com/Eyevinn/dash-mpd v0.19.0
+	github.com/Eyevinn/dash-mpd v0.19.1
 	github.com/Eyevinn/hls-m3u8 v0.7.0
 	github.com/refraction-networking/utls v1.8.2
 	golang.org/x/net v0.63.0
